@@ -2,6 +2,7 @@ Csound and Max/MSP files proposing a simulation of the instruments used in Stock
 Instrument simulation designed by Antonio de Sousa Dias
 
 The Max/MSP patches and the Csound orchestras and scores provided here, show an attempt to simulate the techniques used by Stockhausen's Elektronisches Studie II (1954).
+For more on the subject see [Deux contributions à la pédagogie de la musique électroacoustique et l’informatique musicale](www.grame.fr/jim07/download/11-SousaDias.pdf) (in french)
 
 # The Csound version
 For the Csound version, there are two types of approach:
