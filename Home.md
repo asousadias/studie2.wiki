@@ -17,6 +17,9 @@ It consists in a monophonic synthesizer showing the same principles (that's the 
 Enjoy
 
 Antonio de Sousa Dias
+
 Universidade de Lisboa, Faculdade de Belas Artes
-a.sousadias@belasartes.ulisboa.pt
-www.sousadias.com
+
+[a.sousadias@belasartes.ulisboa.pt](mailto:a.sousadias@belasartes.ulisboa.pt)
+
+http://www.sousadias.com
